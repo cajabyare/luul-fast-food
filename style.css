@@ -1,0 +1,126 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ } 
+  body{
+
+    font-family: sans-serif;
+    font-weight: 200;
+    font-size: 1.3rem;
+    
+
+}
+header{
+height: 100px;
+display: flex;
+justify-content:space-around;
+padding: 20px;
+
+}
+header,h2{
+    color:#697c8c;
+}
+.hero{
+    background-color: rgb(253, 253, 233);
+    width: 92%;
+    height: auto;
+    display: flex;
+    margin: auto;
+    border: 2px solid rgb(241, 241, 241) ;
+    border-radius: 6px;
+}
+.hero img{
+    margin-right: 24px;
+}
+.hero div{
+    padding: 30px;
+    font-size: 5rem;
+    color: gray;
+}
+nav{
+    width: 400px;
+    height: 80px;
+}
+ul{
+    display: flex;
+    justify-content:space-around;
+    list-style-type: none;
+    
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+a:hover{
+     background-color: #ea939bcc;
+     color: white;
+     border-radius: 5px;
+     padding: 3px 5px;
+}
+ul,li,a{
+    color: #dc757d;
+
+}
+
+.drinks {
+    background-color: rgb(254, 254, 254);
+    height: 400px;
+    width: 100%;
+    margin-top: 80px;
+    border-top: 2px solid rgb(241, 241, 241);
+     border-bottom: 2px solid rgb(241, 241, 241);
+   /*  justify-content: space-around;*/
+     
+}
+.box{
+   
+    width: 100%;
+    margin: auto;
+    padding-left: 70px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    
+   
+}
+ .title{
+    text-align: center;
+    padding-bottom: 10px;
+ }
+.boxd{
+  
+    border: 5px solid rgb(253, 237, 237);
+}  
+image{
+    border-radius: 5px;
+}
+footer {
+    background-color: #697c8c;
+    height: 180px;
+    padding: 40px;
+    box-sizing: border-box;
+   
+}
+.center{
+    text-align:center;
+    
+   
+}
+.one ul li{
+    justify-content: none;
+}
+ .you{
+    color: white;
+    
+    
+    text-align: center;
+ }
+    .sub-footer{
+        text-align: center;
+        background-color: #dc757d;
+        color: white;
+    }
+div .footers{
+    text-align: end;
+}
